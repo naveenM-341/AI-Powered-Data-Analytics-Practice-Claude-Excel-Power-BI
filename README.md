@@ -19,17 +19,16 @@ Use AI to speed up everyday analytics work: cleaning data, writing formulas, com
 
 | Done | Task | Video |
 |:---:|---|---|
-| [ ] | Claude AI with Excel | [23:12](https://www.youtube.com/watch?v=M61KTgh7m-w&t=1392s) |
-| [ ] | Data cleaning and VLOOKUP/XLOOKUP | [29:27](https://www.youtube.com/watch?v=M61KTgh7m-w&t=1767s) |
-| [ ] | Data extraction and sentiment analysis | [38:44](https://www.youtube.com/watch?v=M61KTgh7m-w&t=2324s) |
-| [ ] | Combining multiple tables | [45:17](https://www.youtube.com/watch?v=M61KTgh7m-w&t=2717s) |
-| [ ] | Automating 100 Excel files | [48:41](https://www.youtube.com/watch?v=M61KTgh7m-w&t=2921s) |
-| [ ] | Prompt engineering | [49:48](https://www.youtube.com/watch?v=M61KTgh7m-w&t=2988s) |
-| [ ] | Claude Desktop automation | [1:01:31](https://www.youtube.com/watch?v=M61KTgh7m-w&t=3691s) |
-| [ ] | Power BI dashboard | [1:08:44](https://www.youtube.com/watch?v=M61KTgh7m-w&t=4124s) |
-| [ ] | Interactive HTML dashboard | [1:16:19](https://www.youtube.com/watch?v=M61KTgh7m-w&t=4579s) |
-| [ ] | Dashboard automation | [1:22:16](https://www.youtube.com/watch?v=M61KTgh7m-w&t=4936s) |
-
+| [ ] | Claude AI with Excel |  
+| [ ] | Data cleaning and VLOOKUP/XLOOKUP | 
+| [ ] | Data extraction and sentiment analysis |
+| [ ] | Combining multiple tables | 
+| [ ] | Automating 100 Excel files |
+| [ ] | Prompt engineering |
+| [ ] | Claude Desktop automation | 
+| [ ] | Power BI dashboard | 
+| [ ] | Interactive HTML dashboard |
+| [ ] | Dashboard automation |
 ## Suggested Folder Structure
 
 ```
