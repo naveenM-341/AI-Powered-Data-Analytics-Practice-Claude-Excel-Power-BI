@@ -1,8 +1,6 @@
 # AI-Powered Data Analytics Practice: Claude + Excel + Power BI
+*AI-Powered Data Analyst Workshop 2026*.
 
-Practice project based on Pavan Lalwani's live webinar, *AI-Powered Data Analyst Workshop 2026*.
-
-[Watch the workshop](https://www.youtube.com/watch?v=M61KTgh7m-w)
 
 ## Objective
 
@@ -43,18 +41,4 @@ Use AI to speed up everyday analytics work: cleaning data, writing formulas, com
 └── README.md
 ```
 
-## Getting Started
 
-1. Download the dataset from the link in the video description and save it in `data/raw/`.
-2. Work through the checklist in order.
-3. Save each useful prompt in `prompts/`.
-4. Check AI-generated formulas and totals against the raw data.
-5. Add dashboard screenshots to `screenshots/`.
-
-## Results
-
-_Add your key findings and dashboard screenshots here._
-
-## Credits
-
-Workshop by [Pavan Lalwani](https://www.youtube.com/@PavanLalwani). This repository is for learning practice.
