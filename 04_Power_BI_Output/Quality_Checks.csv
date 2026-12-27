@@ -1,0 +1,14 @@
+﻿Check,Scope,Records_Checked,Failures,Result
+Files processed,Source PDFs,100,0,Pass
+One row per matter,Matter_ID,100,0,Pass
+Required fields present (30),All fields x 100,3000,0,Pass
+Missing fields,All fields x 100,3000,0,Pass
+Duplicate IDs,Matter_ID,100,0,Pass
+Invalid dates,5 date fields x 100,500,0,Pass
+Invalid amounts,5 money fields x 100,500,0,Pass
+Reconciliation: Claim - Paid = Outstanding,Matters,100,0,Pass
+Label vs narrative conflicts,"Claim, Paid, Balance, Offer, Status, Priority, Missing doc, Action",800,0,Pass
+Date order (contract < filing < last < next hearing),Matters,100,0,Pass
+Reference matches matter number,Invoice + contract refs,200,0,Pass
+Valid email format,Client_Email,100,0,Pass
+Superseded values detected and ignored,Claim estimate + diary date,200,0,Pass

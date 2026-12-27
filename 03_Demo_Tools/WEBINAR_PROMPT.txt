@@ -1,0 +1,8 @@
+You are helping prepare a legal operations register from fictional training files. Read all PDFs in 01_Messy_Source_PDFs. Do not read the instructor answer key. First inspect three files and explain their shared pattern; then process all 100.
+
+Return one row per matter with these 30 columns:
+Matter_ID, Case_Number, Case_Type, Forum, City, State, Claimant, Respondent, Client_Name, Client_Role, Lead_Advocate, Contract_Date, Filing_Date, Last_Hearing, Next_Hearing, Response_Deadline, Claim_INR, Paid_INR, Outstanding_INR, Legal_Fee_INR, Status, Priority, Invoice_Reference, Contract_Reference, Client_Email, Client_Phone, Document_Missing, Settlement_Offer_INR, Next_Action, Source_File.
+
+Normalise extra spaces and name casing. Preserve identifiers and uppercase them. Lowercase email addresses. Interpret all dates day first and export as real Excel dates, or YYYY-MM-DD in CSV. Export amounts as numeric INR. Current labelled values override explicitly superseded narrative figures. Settlement offers are not receipts. Keep legal fees separate from principal. Do not guess missing values; flag them for human review. Do not invent legal advice.
+
+Create Consolidated_Legal_Cases.xlsx and .csv, plus an evidence sheet with source filename, field, page and original value. Validate 100 unique matters, no missing expected fields, valid dates, and Claim_INR minus Paid_INR equals Outstanding_INR. Report failures explicitly. Summarise outstanding balance by city and case type, upcoming listings and missing evidence. Explain how to import the output into Power BI.

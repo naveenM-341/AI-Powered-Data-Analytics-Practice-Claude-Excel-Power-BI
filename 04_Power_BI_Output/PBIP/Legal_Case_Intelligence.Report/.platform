@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Legal_Case_Intelligence"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "387ec170-be3b-44e2-9d76-3e67d840c406"
+  }
+}

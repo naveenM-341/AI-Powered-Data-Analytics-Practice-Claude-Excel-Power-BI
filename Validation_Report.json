@@ -1,0 +1,616 @@
+{
+  "passed": true,
+  "documents": 100,
+  "pages_per_document": 6,
+  "total_pages": 600,
+  "columns": 30,
+  "unique_matter_ids": 100,
+  "financial_reconciliation_passed": true,
+  "total_claim_INR": 264126000,
+  "total_outstanding_INR": 169675100,
+  "manifest": [
+    {
+      "file": "Case_File_001.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "e40c448b327a3e97622c950f04127ba619f478b268a47920de973989abccb89e"
+    },
+    {
+      "file": "Case_File_002.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "6c02b84ae5015cfbae54d5c6c4cf5cbde412345cab2b3712b0979bbbffd0dda7"
+    },
+    {
+      "file": "Case_File_003.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "d39a16f1ef176f2353744395a5058fe3290363306fd6f20f853796f6cc7a7caf"
+    },
+    {
+      "file": "Case_File_004.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "850d5c0b8f3e8d107ea87edfde895e9ae095e354c959d3471d2adef6100ded08"
+    },
+    {
+      "file": "Case_File_005.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "2de34b2a49ff31794fe405961fbe376cf99c02db761ff2b4138d7fbc729fbaa6"
+    },
+    {
+      "file": "Case_File_006.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "cc88d95c0f47e51250e8d64553ed82cf786ea67e3d96bb3d2faaaaafff91169a"
+    },
+    {
+      "file": "Case_File_007.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "82d2af578b4d4242ed92b8a6bedac6d4412cafd1aac3d2465318229bb7a1971b"
+    },
+    {
+      "file": "Case_File_008.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "dd9a80724e5fcd8a594eb5e01cb5519a81bda2d1bd38f35f5de5a19639e4c931"
+    },
+    {
+      "file": "Case_File_009.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "ff2784f485ab2413453f9dd922386181cc03d50a658eba5056a11d89ef20b699"
+    },
+    {
+      "file": "Case_File_010.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "a4774ee70d0373721ad0318b0068a6f235c598851ee421f552800223da88c33b"
+    },
+    {
+      "file": "Case_File_011.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "64a46d3cb121937f5aca2e3155e78edc75bf041a28abb8c9e7b4280b1d7398c7"
+    },
+    {
+      "file": "Case_File_012.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "1d8be8e9013c65d8d445f41e0c72a3f3840c4269ead833dbdd7562308e92ef24"
+    },
+    {
+      "file": "Case_File_013.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "a5eb855063d76579c1e94475286ba4f45b02e842b1e85fe0bef4d42d1f9781e7"
+    },
+    {
+      "file": "Case_File_014.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "86ce4ece8409293fc81e1e0a579e42fa8369d1abc6c43164490ea2df92a27490"
+    },
+    {
+      "file": "Case_File_015.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "4324978590333a094c33773703e0af11ec6aea0ed55e4227b0c50373be07c93b"
+    },
+    {
+      "file": "Case_File_016.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "43de5553f34d41f0913f3d1349c84286df05f6295ff77cdd01efcefbea40b1df"
+    },
+    {
+      "file": "Case_File_017.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "b3c661155bfc9d10baa384fa7d99316629c77ed719c0b6e87c67348011130608"
+    },
+    {
+      "file": "Case_File_018.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "32f8d74b935bfcb230133cae6d6a84ce88fad569d288267e63ad2af6a1aba5b0"
+    },
+    {
+      "file": "Case_File_019.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "e320bcf0182d49de23eec7e7f969817e5119e80d8669e08c62b2f1f06e8c0d33"
+    },
+    {
+      "file": "Case_File_020.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "6958fc83a20db7459c38c0c79cda466ee347d55fad08ef4239b908f46aac9106"
+    },
+    {
+      "file": "Case_File_021.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "bdd1ce9bbf74eb815114ccaa333b9b94264dc8e1b61a8fffda671c9001f996b4"
+    },
+    {
+      "file": "Case_File_022.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "4257708952030778bba5072a05fe01f57ad8d2f395b41e918815d6a35c862b61"
+    },
+    {
+      "file": "Case_File_023.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "91be32957a7b071eb24d9ff956bf8a86c3c1e3333909867b777a5f716d61285f"
+    },
+    {
+      "file": "Case_File_024.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "7ac96b008f3423c1215533bd64e61e7fd69879a0220826cacf16c1df852cac62"
+    },
+    {
+      "file": "Case_File_025.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "5908d64398737514556f90bafa92fca01f328f666d5c4600dfa0793a5fed32e5"
+    },
+    {
+      "file": "Case_File_026.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "17a1870c9f9211de0ccb9223246bf5106ea1ea44b33df6b51da54bf2d794b279"
+    },
+    {
+      "file": "Case_File_027.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "c2b6c85b6cbf2bf7d76d50e027e347691611abc82d631512300056215908242f"
+    },
+    {
+      "file": "Case_File_028.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "89f6fe20955a35f093d4de94312f345dbd3193d4f37142acfc0db6ea64c0232e"
+    },
+    {
+      "file": "Case_File_029.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "0a8e76134d83209afe409d0cb06806132aa1d84a9fea14bb1f8d47450eefdb4e"
+    },
+    {
+      "file": "Case_File_030.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "f026901943dff1c628a99658f656398de40115b461d3b4080eb923b7e3e0640b"
+    },
+    {
+      "file": "Case_File_031.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "cff927a393e29331b55e321cd380a29960f62e15cd24645807647c1f49560443"
+    },
+    {
+      "file": "Case_File_032.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "ffe62bee1051dddefa7e64cde63a908af69604d10f899c30758d30584ecc7416"
+    },
+    {
+      "file": "Case_File_033.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "1810808d68c08de408e38b80917f895c67ddb16abb71ab48426bc27919580304"
+    },
+    {
+      "file": "Case_File_034.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "9f9997227ef1c0ae6cd3a7d0db962273e12f430de08cc58020a048480e278f76"
+    },
+    {
+      "file": "Case_File_035.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "35ac06adf1f37a9a7861c4747e0fe7bd378e094cdeafd72834574bc4556d99b7"
+    },
+    {
+      "file": "Case_File_036.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "4b6c382aba13eb7c938cc04ec48ca63c6c8f950f69479835d7c697f2998d7406"
+    },
+    {
+      "file": "Case_File_037.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "4d7a5e373bd9c8c0efc23ef262c31919185c80c6763e584e1281d2757878de96"
+    },
+    {
+      "file": "Case_File_038.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "452fa2edb0f53b04e9675595fe700001b6fd008b8f70a0a7c21d98196ae3d52e"
+    },
+    {
+      "file": "Case_File_039.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "a724d1481e2b0371b1fa3e3f290e571855d9194f901a7941da7c8c39ed3b6ce3"
+    },
+    {
+      "file": "Case_File_040.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "c2df4f6bbf704ed362b9a9ae7c4be03dd02a926b1d56bcf3199c402d1ca57bb7"
+    },
+    {
+      "file": "Case_File_041.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "7189f10589f8779408d9d44bfe62e4d8e2e88cd7187cc4b010bf19377c76a9f2"
+    },
+    {
+      "file": "Case_File_042.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "5acfa712b4cf6b7a08f5978a8b32343cb97a38ce78a7ed25ece4a140d802a81c"
+    },
+    {
+      "file": "Case_File_043.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "0452800477005fb6e4714398a1d3394910c8c604b07fe82e169bdd5efeee3cc3"
+    },
+    {
+      "file": "Case_File_044.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "16f885ff82c595d9c1c2840a1d519ce0a306ff443421a959c00eaa98b6bb8119"
+    },
+    {
+      "file": "Case_File_045.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "a9cf8e4a037cb77ab25df59d16fecfe46e87af97a555e3d3ac60d32af9af9bc4"
+    },
+    {
+      "file": "Case_File_046.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "a3e829388063296b6501b423ed18ade18a003320fb7a7cff21211d9d1f3f4394"
+    },
+    {
+      "file": "Case_File_047.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "59f72774cde8246326a6ebbe149620bc1afb4ae2ae3da26c5f62c1dc490e727f"
+    },
+    {
+      "file": "Case_File_048.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "3f033b9d3d2cd284960ffbd6bdeebd6e4ecbee72a7e40dfbec76f7b91d464c99"
+    },
+    {
+      "file": "Case_File_049.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "47d02d4cb7114a32f07bffded208ca591269ff8abead0c19d6b5d34d1d376d45"
+    },
+    {
+      "file": "Case_File_050.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "a2b6badbb41940478cce87fa5f4e0ac645506f4744befcb403a1f819eaf7e784"
+    },
+    {
+      "file": "Case_File_051.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "16f41bc305cc6838b1d6b0958963274f1e245472d9e2baf12b5673d03365faec"
+    },
+    {
+      "file": "Case_File_052.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "46f45b4a3a1c73a593c7404da1b9eebeb84afafe259aebb8f32c3e03a6e3eda7"
+    },
+    {
+      "file": "Case_File_053.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "12b816f76528770edec2d495111ba3c8077c2a7e61ce4d5a21c1f1e21e59c5a3"
+    },
+    {
+      "file": "Case_File_054.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "8b8ed352267042d930715f8ee982298311b1e5e0dc360fd0aa7cd840f5732054"
+    },
+    {
+      "file": "Case_File_055.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "71200c4adf51bc30dcd7df48232660c785cca7117441f0e1f31093db23cd24ba"
+    },
+    {
+      "file": "Case_File_056.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "e2c92f574ac1ff32497ac27a3b92753572589a2119fba43ce24fa794a7af31b8"
+    },
+    {
+      "file": "Case_File_057.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "5f2c10f9c4e1e3d4fce9cec7e663d0c5e2c2e087e9833eaeb399b3c1d7755e45"
+    },
+    {
+      "file": "Case_File_058.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "29704e5de042cb997e38cc5e6f993f8224d39bc38b9bec988578e596e8912ff1"
+    },
+    {
+      "file": "Case_File_059.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "c319d4aa796bd020979382190b157e622c44d03868a7b23179430c82c51793b1"
+    },
+    {
+      "file": "Case_File_060.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "2c2b7af149a3753a416599965c974ce59fe86328ca2dc2e12071548331b4a004"
+    },
+    {
+      "file": "Case_File_061.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "f0bcc1170c8a98a6da7dde37da7e67e301e86df223fda4e037d6a1708b488488"
+    },
+    {
+      "file": "Case_File_062.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "c3bc670980bd6081fbf20b2b8977d0b1fc1ce250f3dd84d39ad4812d29fc368a"
+    },
+    {
+      "file": "Case_File_063.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "f1b8375fad3c2b6b6b44ffa3fb3a1aa4037bdb1bc323fd6fd0d6c1eda32a1d16"
+    },
+    {
+      "file": "Case_File_064.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "5e2ed55a14073a1c47af272b9e6dfc46ea0587ccaf0fd5525c8ae36fcc488910"
+    },
+    {
+      "file": "Case_File_065.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "812cd48dc4d366ee62bd5d3029050d18dc0f9c7eaf1a76f913fd84c0bfbc137a"
+    },
+    {
+      "file": "Case_File_066.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "45b8c0873985deec11b31a24b6b2a883ff2a29e3fb8b6672af204d2b4b9f83d7"
+    },
+    {
+      "file": "Case_File_067.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "db9c48124bdab7576e2d8f7e25a9bc2ff2d95a1abdb1db46fc2a4884d13db69b"
+    },
+    {
+      "file": "Case_File_068.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "d8a8819041e06d7e829863a74952d1692026a19a6ac835323d612d86f2fefc63"
+    },
+    {
+      "file": "Case_File_069.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "8e51573aae64c99b547011b3db6085fb3a9b105d3660dbd7eb18c0a066ff5b5e"
+    },
+    {
+      "file": "Case_File_070.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "171ace3a0040056364a9985456d1b1dd85f31e842e6b65c0dd17c8eded8a2732"
+    },
+    {
+      "file": "Case_File_071.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "5f3c4f3679c1b6eb84c0204c76a63c7a14cc01caaa9025282f1ccfb2ebf16639"
+    },
+    {
+      "file": "Case_File_072.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "5d17cd52929241df342aa34bfe6387d59f2d58342fd25a26b559fb5faa869c50"
+    },
+    {
+      "file": "Case_File_073.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "975316a0a932ef7e9a942a796819b703e9f10a7494cecf32ef72e6f290652b9c"
+    },
+    {
+      "file": "Case_File_074.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "30032a39d17bae26441262c975323650a7497bb7df3cd5a5353d73d02043a282"
+    },
+    {
+      "file": "Case_File_075.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "43bc50456912b1b8013b21d3ab271b1529a90eb955ea386f95c3d32cd624455d"
+    },
+    {
+      "file": "Case_File_076.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "b0d493daf2d7906980b30ff9c718bfaad2e9e69d8d7157e54ed76891ecc11596"
+    },
+    {
+      "file": "Case_File_077.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "ae7440b8629ad7d4c78be32c04f7fdd0d00fcee997ee5415a8ce78d9be63aaa1"
+    },
+    {
+      "file": "Case_File_078.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "0c3d028c73c257442cd3a1d321d9243d488f34d2008bfd8c3bb70dfb94eec86b"
+    },
+    {
+      "file": "Case_File_079.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "11ae86f94dee0998e4ca1b080c6d6b68fb88f75684a8f5959777eadf3e306cba"
+    },
+    {
+      "file": "Case_File_080.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "261d9af84789033c1d1a506b2948ef6bf3da90a6f0e952dcb4a13af31d59b02b"
+    },
+    {
+      "file": "Case_File_081.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "de41530c853d62d4f69536b48c6ce7477c3c6e3f8f2fa597b57b35540dc12e9d"
+    },
+    {
+      "file": "Case_File_082.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "6a70555b9a06e06d5d6bf35abe458a7f20927f0c841f9f6f1d208479e0c2a47c"
+    },
+    {
+      "file": "Case_File_083.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "05ad55c0c00b777f46e3e52b065ed2d49408066f53470794130026f2c8849f78"
+    },
+    {
+      "file": "Case_File_084.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "423b54019351935c53562b1c53d3dabf9851e79d2210232f3b54e46869812c8f"
+    },
+    {
+      "file": "Case_File_085.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "89158e22339976634ab8ed4503b3c93e6cf0adfed6673e716efa7de93f70b25d"
+    },
+    {
+      "file": "Case_File_086.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "f4be5a8c2d218216717a714279f857aebd1a6d03f9ac6042b35f468d0f7d621e"
+    },
+    {
+      "file": "Case_File_087.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "1fae578870402907f38c6902a8de5a9ed66ac74b51e7d1931d03d41816b429cf"
+    },
+    {
+      "file": "Case_File_088.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "4a7eda810a4945df4a08efb15577a9367dcb5b8a539898a13ee90a96350c898d"
+    },
+    {
+      "file": "Case_File_089.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "61a7de9026b75f1fad1b975ec15a8285c34b3ba497c2c07468c768d37e84fc24"
+    },
+    {
+      "file": "Case_File_090.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "3b5eb375509c9b30fc6461f93533f5645ee6358e44fd446444a4bcf3f2d9f7aa"
+    },
+    {
+      "file": "Case_File_091.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "d93d7f4f06ff6bd58aebbff9c3a9965abbfc959d4733c28bcaa27b2be63b3076"
+    },
+    {
+      "file": "Case_File_092.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "86ef761fa35351221709b6fb4fb996b0baf4587cf11d5c9781aa5abef34ba081"
+    },
+    {
+      "file": "Case_File_093.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "db30e01090afa0cea2fd2c9e57a2aa62a8fb33f49bfa5297184bd29f9ff34a2e"
+    },
+    {
+      "file": "Case_File_094.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "2c87469a67d18e6325e5c3d32c90694bcbbcc782157f2e1399b2341091a20719"
+    },
+    {
+      "file": "Case_File_095.pdf",
+      "pages": 6,
+      "words": 1520,
+      "sha256": "07de85a13cd9dc6bebd4cfe4b4a7edd1a11fe02f174f5e0ce3c42112e28dcb81"
+    },
+    {
+      "file": "Case_File_096.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "b0a5fb9538d8229050787b221645f3c460fd446909152d4d1596e7b9fe4885c4"
+    },
+    {
+      "file": "Case_File_097.pdf",
+      "pages": 6,
+      "words": 1516,
+      "sha256": "a20f7c6faff0a6dca5b45afaab17ce444f2c609f2a430b79edcbf245895f70a5"
+    },
+    {
+      "file": "Case_File_098.pdf",
+      "pages": 6,
+      "words": 1522,
+      "sha256": "603dc6945ca100561931b653cc3436474ce68ffce95827c4b230a26ade941fae"
+    },
+    {
+      "file": "Case_File_099.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "4fbe68fbc034083207c49c93f6fecd8a60557a15e50c41bac74fcb454c2fa077"
+    },
+    {
+      "file": "Case_File_100.pdf",
+      "pages": 6,
+      "words": 1521,
+      "sha256": "8599d7971af4355d2084f2abdbaac1e7f4434287e49752585ac8b7c8014d05e1"
+    }
+  ],
+  "extractor_cells_compared": 3000,
+  "extractor_mismatches": 0,
+  "text_comparison": "case insensitive and whitespace normalised; numbers and dates exact"
+}

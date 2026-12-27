@@ -1,0 +1,1459 @@
+{
+  "name": "Legal_Case_Intelligence",
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "Cases",
+        "columns": [
+          {
+            "name": "Matter_ID",
+            "dataType": "string",
+            "sourceColumn": "Matter_ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Case_Number",
+            "dataType": "string",
+            "sourceColumn": "Case_Number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Case_Type",
+            "dataType": "string",
+            "sourceColumn": "Case_Type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Forum",
+            "dataType": "string",
+            "sourceColumn": "Forum",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "City",
+            "dataType": "string",
+            "sourceColumn": "City",
+            "summarizeBy": "none",
+            "dataCategory": "City"
+          },
+          {
+            "name": "State",
+            "dataType": "string",
+            "sourceColumn": "State",
+            "summarizeBy": "none",
+            "dataCategory": "StateOrProvince"
+          },
+          {
+            "name": "Claimant",
+            "dataType": "string",
+            "sourceColumn": "Claimant",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Respondent",
+            "dataType": "string",
+            "sourceColumn": "Respondent",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Client_Name",
+            "dataType": "string",
+            "sourceColumn": "Client_Name",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Client_Role",
+            "dataType": "string",
+            "sourceColumn": "Client_Role",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Lead_Advocate",
+            "dataType": "string",
+            "sourceColumn": "Lead_Advocate",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Status",
+            "dataType": "string",
+            "sourceColumn": "Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Priority",
+            "dataType": "string",
+            "sourceColumn": "Priority",
+            "summarizeBy": "none",
+            "sortByColumn": "Priority_Order"
+          },
+          {
+            "name": "Invoice_Reference",
+            "dataType": "string",
+            "sourceColumn": "Invoice_Reference",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Contract_Reference",
+            "dataType": "string",
+            "sourceColumn": "Contract_Reference",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Client_Email",
+            "dataType": "string",
+            "sourceColumn": "Client_Email",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Client_Phone",
+            "dataType": "string",
+            "sourceColumn": "Client_Phone",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Document_Missing",
+            "dataType": "string",
+            "sourceColumn": "Document_Missing",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Next_Action",
+            "dataType": "string",
+            "sourceColumn": "Next_Action",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source_File",
+            "dataType": "string",
+            "sourceColumn": "Source_File",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Contract_Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Contract_Date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy"
+          },
+          {
+            "name": "Filing_Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Filing_Date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy"
+          },
+          {
+            "name": "Last_Hearing",
+            "dataType": "dateTime",
+            "sourceColumn": "Last_Hearing",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy"
+          },
+          {
+            "name": "Next_Hearing",
+            "dataType": "dateTime",
+            "sourceColumn": "Next_Hearing",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy"
+          },
+          {
+            "name": "Response_Deadline",
+            "dataType": "dateTime",
+            "sourceColumn": "Response_Deadline",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy"
+          },
+          {
+            "name": "Claim_INR",
+            "dataType": "double",
+            "sourceColumn": "Claim_INR",
+            "summarizeBy": "none",
+            "formatString": "\"₹\"#,0"
+          },
+          {
+            "name": "Paid_INR",
+            "dataType": "double",
+            "sourceColumn": "Paid_INR",
+            "summarizeBy": "none",
+            "formatString": "\"₹\"#,0"
+          },
+          {
+            "name": "Outstanding_INR",
+            "dataType": "double",
+            "sourceColumn": "Outstanding_INR",
+            "summarizeBy": "none",
+            "formatString": "\"₹\"#,0"
+          },
+          {
+            "name": "Legal_Fee_INR",
+            "dataType": "double",
+            "sourceColumn": "Legal_Fee_INR",
+            "summarizeBy": "none",
+            "formatString": "\"₹\"#,0"
+          },
+          {
+            "name": "Settlement_Offer_INR",
+            "dataType": "double",
+            "sourceColumn": "Settlement_Offer_INR",
+            "summarizeBy": "none",
+            "formatString": "\"₹\"#,0"
+          },
+          {
+            "name": "Document_Status",
+            "dataType": "string",
+            "sourceColumn": "Document_Status",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Priority_Order",
+            "dataType": "int64",
+            "sourceColumn": "Priority_Order",
+            "summarizeBy": "none",
+            "formatString": "0",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Cases",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    // Repeatable cleaning applied on every refresh (source = combined extraction CSV)",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"Combined_Legal_Cases.csv\"), [Delimiter = \",\", Columns = 30, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    CleanSpaces = (t as nullable text) as nullable text =>",
+                "        if t = null then null else Text.Combine(List.Select(Text.Split(Text.Clean(Text.Trim(t)), \" \"), each _ <> \"\"), \" \"),",
+                "    Trimmed = Table.TransformColumns(Promoted, List.Transform(Table.ColumnNames(Promoted), each {_, CleanSpaces, type nullable text})),",
+                "    BlankToNull = Table.ReplaceValue(Trimmed, \"\", null, Replacer.ReplaceValue, Table.ColumnNames(Trimmed)),",
+                "    UpperIds = Table.TransformColumns(BlankToNull, List.Transform({\"Matter_ID\", \"Case_Number\", \"Invoice_Reference\", \"Contract_Reference\"}, each {_, (t) => if t = null then null else Text.Upper(Text.Remove(t, \" \")), type nullable text})),",
+                "    LowerEmail = Table.TransformColumns(UpperIds, {{\"Client_Email\", (t) => if t = null then null else Text.Lower(t), type nullable text}}),",
+                "    ProperCase = Table.TransformColumns(LowerEmail, List.Transform({\"Case_Type\", \"Forum\", \"City\", \"State\", \"Claimant\", \"Respondent\", \"Client_Name\", \"Client_Role\", \"Lead_Advocate\", \"Status\", \"Priority\", \"Next_Action\", \"Document_Missing\"}, each {_, (t) => if t = null then null else Text.Proper(t), type nullable text})),",
+                "    Typed = Table.TransformColumnTypes(ProperCase, {{\"Contract_Date\", type date}, {\"Filing_Date\", type date}, {\"Last_Hearing\", type date}, {\"Next_Hearing\", type date}, {\"Response_Deadline\", type date}, {\"Claim_INR\", type number}, {\"Paid_INR\", type number}, {\"Outstanding_INR\", type number}, {\"Legal_Fee_INR\", type number}, {\"Settlement_Offer_INR\", type number}}, \"en-US\"),",
+                "    InvalidToNull = Table.ReplaceErrorValues(Typed, {{\"Contract_Date\", null}, {\"Filing_Date\", null}, {\"Last_Hearing\", null}, {\"Next_Hearing\", null}, {\"Response_Deadline\", null}, {\"Claim_INR\", null}, {\"Paid_INR\", null}, {\"Outstanding_INR\", null}, {\"Legal_Fee_INR\", null}, {\"Settlement_Offer_INR\", null}}),",
+                "    DocStatus = Table.AddColumn(InvalidToNull, \"Document_Status\", each if [Document_Missing] = null then \"Not recorded\" else if Text.Lower([Document_Missing]) = \"none\" then \"No missing document\" else \"Missing document\", type text),",
+                "    PriorityOrder = Table.AddColumn(DocStatus, \"Priority_Order\", each if [Priority] = \"High\" then 1 else if [Priority] = \"Medium\" then 2 else if [Priority] = \"Low\" then 3 else 9, Int64.Type)",
+                "in",
+                "    PriorityOrder"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Filing Date",
+        "columns": [
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "isKey": true
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none",
+            "formatString": "0"
+          },
+          {
+            "name": "MonthKey",
+            "dataType": "int64",
+            "sourceColumn": "MonthKey",
+            "summarizeBy": "none",
+            "formatString": "0",
+            "isHidden": true
+          },
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "summarizeBy": "none",
+            "sortByColumn": "MonthKey"
+          },
+          {
+            "name": "Month Start",
+            "dataType": "dateTime",
+            "sourceColumn": "Month Start",
+            "summarizeBy": "none",
+            "formatString": "MMM yyyy"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Filing Date",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    StartDate = #date(2026, 1, 1),",
+                "    EndDate = #date(2027, 3, 31),",
+                "    Dates = List.Dates(StartDate, Duration.Days(EndDate - StartDate) + 1, #duration(1, 0, 0, 0)),",
+                "    AsTable = Table.FromList(Dates, Splitter.SplitByNothing(), type table [Date = date]),",
+                "    AddYear = Table.AddColumn(AsTable, \"Year\", each Date.Year([Date]), Int64.Type),",
+                "    AddMonthKey = Table.AddColumn(AddYear, \"MonthKey\", each Date.Year([Date]) * 100 + Date.Month([Date]), Int64.Type),",
+                "    AddMonth = Table.AddColumn(AddMonthKey, \"Month\", each Date.ToText([Date], \"MMM yyyy\", \"en-US\"), type text),",
+                "    AddMonthStart = Table.AddColumn(AddMonth, \"Month Start\", each Date.StartOfMonth([Date]), type date)",
+                "in",
+                "    AddMonthStart"
+              ]
+            }
+          }
+        ],
+        "dataCategory": "Time"
+      },
+      {
+        "name": "Hearing Date",
+        "columns": [
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "isKey": true
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none",
+            "formatString": "0"
+          },
+          {
+            "name": "MonthKey",
+            "dataType": "int64",
+            "sourceColumn": "MonthKey",
+            "summarizeBy": "none",
+            "formatString": "0",
+            "isHidden": true
+          },
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "summarizeBy": "none",
+            "sortByColumn": "MonthKey"
+          },
+          {
+            "name": "Month Start",
+            "dataType": "dateTime",
+            "sourceColumn": "Month Start",
+            "summarizeBy": "none",
+            "formatString": "MMM yyyy"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Hearing Date",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    StartDate = #date(2026, 1, 1),",
+                "    EndDate = #date(2027, 3, 31),",
+                "    Dates = List.Dates(StartDate, Duration.Days(EndDate - StartDate) + 1, #duration(1, 0, 0, 0)),",
+                "    AsTable = Table.FromList(Dates, Splitter.SplitByNothing(), type table [Date = date]),",
+                "    AddYear = Table.AddColumn(AsTable, \"Year\", each Date.Year([Date]), Int64.Type),",
+                "    AddMonthKey = Table.AddColumn(AddYear, \"MonthKey\", each Date.Year([Date]) * 100 + Date.Month([Date]), Int64.Type),",
+                "    AddMonth = Table.AddColumn(AddMonthKey, \"Month\", each Date.ToText([Date], \"MMM yyyy\", \"en-US\"), type text),",
+                "    AddMonthStart = Table.AddColumn(AddMonth, \"Month Start\", each Date.StartOfMonth([Date]), type date)",
+                "in",
+                "    AddMonthStart"
+              ]
+            }
+          }
+        ],
+        "dataCategory": "Time"
+      },
+      {
+        "name": "Response Date",
+        "columns": [
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "isKey": true
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none",
+            "formatString": "0"
+          },
+          {
+            "name": "MonthKey",
+            "dataType": "int64",
+            "sourceColumn": "MonthKey",
+            "summarizeBy": "none",
+            "formatString": "0",
+            "isHidden": true
+          },
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "summarizeBy": "none",
+            "sortByColumn": "MonthKey"
+          },
+          {
+            "name": "Month Start",
+            "dataType": "dateTime",
+            "sourceColumn": "Month Start",
+            "summarizeBy": "none",
+            "formatString": "MMM yyyy"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Response Date",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    StartDate = #date(2026, 1, 1),",
+                "    EndDate = #date(2027, 3, 31),",
+                "    Dates = List.Dates(StartDate, Duration.Days(EndDate - StartDate) + 1, #duration(1, 0, 0, 0)),",
+                "    AsTable = Table.FromList(Dates, Splitter.SplitByNothing(), type table [Date = date]),",
+                "    AddYear = Table.AddColumn(AsTable, \"Year\", each Date.Year([Date]), Int64.Type),",
+                "    AddMonthKey = Table.AddColumn(AddYear, \"MonthKey\", each Date.Year([Date]) * 100 + Date.Month([Date]), Int64.Type),",
+                "    AddMonth = Table.AddColumn(AddMonthKey, \"Month\", each Date.ToText([Date], \"MMM yyyy\", \"en-US\"), type text),",
+                "    AddMonthStart = Table.AddColumn(AddMonth, \"Month Start\", each Date.StartOfMonth([Date]), type date)",
+                "in",
+                "    AddMonthStart"
+              ]
+            }
+          }
+        ],
+        "dataCategory": "Time"
+      },
+      {
+        "name": "Reporting Date",
+        "columns": [
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Date",
+            "summarizeBy": "none",
+            "formatString": "dd MMM yyyy",
+            "isKey": true
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "sourceColumn": "Year",
+            "summarizeBy": "none",
+            "formatString": "0"
+          },
+          {
+            "name": "MonthKey",
+            "dataType": "int64",
+            "sourceColumn": "MonthKey",
+            "summarizeBy": "none",
+            "formatString": "0",
+            "isHidden": true
+          },
+          {
+            "name": "Month",
+            "dataType": "string",
+            "sourceColumn": "Month",
+            "summarizeBy": "none",
+            "sortByColumn": "MonthKey"
+          },
+          {
+            "name": "Month Start",
+            "dataType": "dateTime",
+            "sourceColumn": "Month Start",
+            "summarizeBy": "none",
+            "formatString": "MMM yyyy"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Reporting Date",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    StartDate = #date(2026, 3, 1),",
+                "    EndDate = #date(2027, 1, 31),",
+                "    Dates = List.Dates(StartDate, Duration.Days(EndDate - StartDate) + 1, #duration(1, 0, 0, 0)),",
+                "    AsTable = Table.FromList(Dates, Splitter.SplitByNothing(), type table [Date = date]),",
+                "    AddYear = Table.AddColumn(AsTable, \"Year\", each Date.Year([Date]), Int64.Type),",
+                "    AddMonthKey = Table.AddColumn(AddYear, \"MonthKey\", each Date.Year([Date]) * 100 + Date.Month([Date]), Int64.Type),",
+                "    AddMonth = Table.AddColumn(AddMonthKey, \"Month\", each Date.ToText([Date], \"MMM yyyy\", \"en-US\"), type text),",
+                "    AddMonthStart = Table.AddColumn(AddMonth, \"Month Start\", each Date.StartOfMonth([Date]), type date)",
+                "in",
+                "    AddMonthStart"
+              ]
+            }
+          }
+        ],
+        "dataCategory": "Time"
+      },
+      {
+        "name": "Age Band",
+        "columns": [
+          {
+            "name": "Age Band",
+            "dataType": "string",
+            "sourceColumn": "Age Band",
+            "summarizeBy": "none",
+            "sortByColumn": "Band Order"
+          },
+          {
+            "name": "Min Days",
+            "dataType": "int64",
+            "sourceColumn": "Min Days",
+            "summarizeBy": "none",
+            "formatString": "0",
+            "isHidden": true
+          },
+          {
+            "name": "Max Days",
+            "dataType": "int64",
+            "sourceColumn": "Max Days",
+            "summarizeBy": "none",
+            "formatString": "0",
+            "isHidden": true
+          },
+          {
+            "name": "Band Order",
+            "dataType": "int64",
+            "sourceColumn": "Band Order",
+            "summarizeBy": "none",
+            "formatString": "0",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Age Band",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [Age Band = text, Min Days = Int64.Type, Max Days = Int64.Type, Band Order = Int64.Type], {",
+                "        {\"0–30 days\", 0, 30, 1}, {\"31–90 days\", 31, 90, 2}, {\"91–180 days\", 91, 180, 3},",
+                "        {\"181–270 days\", 181, 270, 4}, {\"271+ days\", 271, 100000, 5}, {\"Filed after Reporting Date\", -1, -1, 6}})",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Evidence",
+        "columns": [
+          {
+            "name": "Matter_ID",
+            "dataType": "string",
+            "sourceColumn": "Matter_ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source_File",
+            "dataType": "string",
+            "sourceColumn": "Source_File",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "PDF_Page",
+            "dataType": "int64",
+            "sourceColumn": "PDF_Page",
+            "summarizeBy": "none",
+            "formatString": "0"
+          },
+          {
+            "name": "Field",
+            "dataType": "string",
+            "sourceColumn": "Field",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source_Label",
+            "dataType": "string",
+            "sourceColumn": "Source_Label",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Original_Text",
+            "dataType": "string",
+            "sourceColumn": "Original_Text",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Clean_Value",
+            "dataType": "string",
+            "sourceColumn": "Clean_Value",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Transformation",
+            "dataType": "string",
+            "sourceColumn": "Transformation",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Evidence_Key",
+            "dataType": "string",
+            "sourceColumn": "Evidence_Key",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Evidence",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"Extraction_Evidence.csv\"), [Delimiter = \",\", Columns = 9, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Matter_ID\", type text}, {\"Source_File\", type text}, {\"PDF_Page\", Int64.Type}, {\"Field\", type text}, {\"Source_Label\", type text}, {\"Original_Text\", type text}, {\"Clean_Value\", type text}, {\"Transformation\", type text}, {\"Evidence_Key\", type text}}, \"en-US\"),",
+                "    NoPageToNull = Table.ReplaceErrorValues(Typed, {{\"PDF_Page\", null}})",
+                "in",
+                "    NoPageToNull"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Issues",
+        "columns": [
+          {
+            "name": "Matter_ID",
+            "dataType": "string",
+            "sourceColumn": "Matter_ID",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Source_File",
+            "dataType": "string",
+            "sourceColumn": "Source_File",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Field",
+            "dataType": "string",
+            "sourceColumn": "Field",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Issue_Type",
+            "dataType": "string",
+            "sourceColumn": "Issue_Type",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Detail",
+            "dataType": "string",
+            "sourceColumn": "Detail",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Severity",
+            "dataType": "string",
+            "sourceColumn": "Severity",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Issues",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"Review_Issues.csv\"), [Delimiter = \",\", Columns = 6, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Matter_ID\", type text}, {\"Source_File\", type text}, {\"Field\", type text}, {\"Issue_Type\", type text}, {\"Detail\", type text}, {\"Severity\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "_Measures",
+        "columns": [
+          {
+            "name": "Placeholder",
+            "dataType": "string",
+            "sourceColumn": "Placeholder",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "_Measures",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = #table(type table [Placeholder = text], {})",
+                "in",
+                "    Source"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Total Cases",
+            "expression": [
+              "DISTINCTCOUNT ( Cases[Matter_ID] )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "1 Core",
+            "description": "Distinct matter count"
+          },
+          {
+            "name": "Total Claims INR",
+            "expression": [
+              "SUM ( Cases[Claim_INR] )"
+            ],
+            "formatString": "\"₹\"#,0",
+            "displayFolder": "1 Core"
+          },
+          {
+            "name": "Payments Received INR",
+            "expression": [
+              "SUM ( Cases[Paid_INR] )"
+            ],
+            "formatString": "\"₹\"#,0",
+            "displayFolder": "1 Core",
+            "description": "Labelled payments received only. Settlement proposals and fee budgets are NOT included."
+          },
+          {
+            "name": "Outstanding Principal INR",
+            "expression": [
+              "SUM ( Cases[Outstanding_INR] )"
+            ],
+            "formatString": "\"₹\"#,0",
+            "displayFolder": "1 Core",
+            "description": "Outstanding principal; legal fee budget is kept separate."
+          },
+          {
+            "name": "Legal Fee Budget INR",
+            "expression": [
+              "SUM ( Cases[Legal_Fee_INR] )"
+            ],
+            "formatString": "\"₹\"#,0",
+            "displayFolder": "1 Core"
+          },
+          {
+            "name": "Proposed Settlement INR",
+            "expression": [
+              "SUM ( Cases[Settlement_Offer_INR] )"
+            ],
+            "formatString": "\"₹\"#,0",
+            "displayFolder": "1 Core",
+            "description": "Negotiation proposals only — not payments."
+          },
+          {
+            "name": "Collection %",
+            "expression": [
+              "DIVIDE ( [Payments Received INR], [Total Claims INR] )"
+            ],
+            "formatString": "0.0%",
+            "displayFolder": "1 Core",
+            "description": "Total payments ÷ total claims (ratio of totals, not an average of case percentages)."
+          },
+          {
+            "name": "Avg Outstanding INR",
+            "expression": [
+              "DIVIDE ( [Outstanding Principal INR], [Total Cases] )"
+            ],
+            "formatString": "\"₹\"#,0",
+            "displayFolder": "1 Core"
+          },
+          {
+            "name": "Cases With Missing Docs",
+            "expression": [
+              "CALCULATE ( DISTINCTCOUNT ( Cases[Matter_ID] ), KEEPFILTERS ( Cases[Document_Missing] <> \"None\" && NOT ISBLANK ( Cases[Document_Missing] ) ) )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "1 Core"
+          },
+          {
+            "name": "Cases Without Missing Docs",
+            "expression": [
+              "CALCULATE ( DISTINCTCOUNT ( Cases[Matter_ID] ), KEEPFILTERS ( Cases[Document_Missing] = \"None\" ) )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "1 Core"
+          },
+          {
+            "name": "Reconciliation Check INR",
+            "expression": [
+              "SUMX ( Cases, Cases[Claim_INR] - Cases[Paid_INR] - Cases[Outstanding_INR] )"
+            ],
+            "formatString": "\"₹\"#,0",
+            "displayFolder": "1 Core"
+          },
+          {
+            "name": "Claims (₹ lakh)",
+            "expression": [
+              "DIVIDE ( [Total Claims INR], 100000 )"
+            ],
+            "formatString": "\"₹\"#,0.00\" L\"",
+            "displayFolder": "2 Lakh display"
+          },
+          {
+            "name": "Payments (₹ lakh)",
+            "expression": [
+              "DIVIDE ( [Payments Received INR], 100000 )"
+            ],
+            "formatString": "\"₹\"#,0.00\" L\"",
+            "displayFolder": "2 Lakh display"
+          },
+          {
+            "name": "Outstanding (₹ lakh)",
+            "expression": [
+              "DIVIDE ( [Outstanding Principal INR], 100000 )"
+            ],
+            "formatString": "\"₹\"#,0.00\" L\"",
+            "displayFolder": "2 Lakh display"
+          },
+          {
+            "name": "Legal Fee Budget (₹ lakh)",
+            "expression": [
+              "DIVIDE ( [Legal Fee Budget INR], 100000 )"
+            ],
+            "formatString": "\"₹\"#,0.00\" L\"",
+            "displayFolder": "2 Lakh display"
+          },
+          {
+            "name": "Proposed Settlement (₹ lakh)",
+            "expression": [
+              "DIVIDE ( [Proposed Settlement INR], 100000 )"
+            ],
+            "formatString": "\"₹\"#,0.00\" L\"",
+            "displayFolder": "2 Lakh display"
+          },
+          {
+            "name": "Avg Outstanding (₹ lakh)",
+            "expression": [
+              "DIVIDE ( [Avg Outstanding INR], 100000 )"
+            ],
+            "formatString": "\"₹\"#,0.00\" L\"",
+            "displayFolder": "2 Lakh display"
+          },
+          {
+            "name": "Top 10 Outstanding (₹ lakh)",
+            "expression": [
+              "VAR r = RANKX ( ALLSELECTED ( Cases[Matter_ID] ), [Outstanding Principal INR], , DESC, SKIP )",
+              "RETURN IF ( HASONEVALUE ( Cases[Matter_ID] ) && r <= 10, [Outstanding (₹ lakh)] )"
+            ],
+            "formatString": "\"₹\"#,0.00\" L\"",
+            "displayFolder": "2 Lakh display"
+          },
+          {
+            "name": "KPI Cases",
+            "expression": [
+              "COALESCE ( [Total Cases], 0 )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "3 KPI cards"
+          },
+          {
+            "name": "KPI Claims",
+            "expression": [
+              "COALESCE ( [Claims (₹ lakh)], 0 )"
+            ],
+            "formatString": "\"₹\"#,0.00\" L\"",
+            "displayFolder": "3 KPI cards"
+          },
+          {
+            "name": "KPI Payments",
+            "expression": [
+              "COALESCE ( [Payments (₹ lakh)], 0 )"
+            ],
+            "formatString": "\"₹\"#,0.00\" L\"",
+            "displayFolder": "3 KPI cards"
+          },
+          {
+            "name": "KPI Outstanding",
+            "expression": [
+              "COALESCE ( [Outstanding (₹ lakh)], 0 )"
+            ],
+            "formatString": "\"₹\"#,0.00\" L\"",
+            "displayFolder": "3 KPI cards"
+          },
+          {
+            "name": "KPI Collection %",
+            "expression": [
+              "COALESCE ( [Collection %], 0 )"
+            ],
+            "formatString": "0.0%",
+            "displayFolder": "3 KPI cards"
+          },
+          {
+            "name": "KPI Legal Fee",
+            "expression": [
+              "COALESCE ( [Legal Fee Budget (₹ lakh)], 0 )"
+            ],
+            "formatString": "\"₹\"#,0.00\" L\"",
+            "displayFolder": "3 KPI cards"
+          },
+          {
+            "name": "KPI Proposed Settlement",
+            "expression": [
+              "COALESCE ( [Proposed Settlement (₹ lakh)], 0 )"
+            ],
+            "formatString": "\"₹\"#,0.00\" L\"",
+            "displayFolder": "3 KPI cards"
+          },
+          {
+            "name": "KPI Avg Outstanding",
+            "expression": [
+              "COALESCE ( [Avg Outstanding (₹ lakh)], 0 )"
+            ],
+            "formatString": "\"₹\"#,0.00\" L\"",
+            "displayFolder": "3 KPI cards"
+          },
+          {
+            "name": "KPI Missing Docs",
+            "expression": [
+              "COALESCE ( [Cases With Missing Docs], 0 )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "3 KPI cards"
+          },
+          {
+            "name": "KPI Hearings 30d",
+            "expression": [
+              "COALESCE ( [Hearings Next 30 Days], 0 )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "3 KPI cards"
+          },
+          {
+            "name": "KPI Past Response",
+            "expression": [
+              "COALESCE ( [Past Response Dates], 0 )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "3 KPI cards"
+          },
+          {
+            "name": "KPI Avg Case Age",
+            "expression": [
+              "VAR a = [Avg Case Age (days)] RETURN IF ( ISBLANK ( a ), \"—\", FORMAT ( a, \"#,0\" ) & \" days\" )"
+            ],
+            "displayFolder": "3 KPI cards"
+          },
+          {
+            "name": "Latest Last Hearing",
+            "expression": [
+              "CALCULATE ( MAX ( Cases[Last_Hearing] ), REMOVEFILTERS () )"
+            ],
+            "formatString": "dd MMM yyyy",
+            "displayFolder": "4 Reporting date"
+          },
+          {
+            "name": "Reporting Date Value",
+            "expression": [
+              "VAR sel = IF ( HASONEVALUE ( 'Reporting Date'[Date] ), VALUES ( 'Reporting Date'[Date] ) )",
+              "RETURN IF ( ISBLANK ( sel ), [Latest Last Hearing], sel )"
+            ],
+            "formatString": "dd MMM yyyy",
+            "displayFolder": "4 Reporting date",
+            "description": "Single selected Reporting Date; falls back to the latest Last_Hearing when nothing is selected."
+          },
+          {
+            "name": "Reporting Date Label",
+            "expression": [
+              "\"Reporting Date: \" & FORMAT ( [Reporting Date Value], \"dd MMM yyyy\" )"
+            ],
+            "displayFolder": "4 Reporting date"
+          },
+          {
+            "name": "Hearings Next 30 Days",
+            "expression": [
+              "VAR rd = [Reporting Date Value]",
+              "RETURN CALCULATE ( DISTINCTCOUNT ( Cases[Matter_ID] ), KEEPFILTERS ( Cases[Next_Hearing] >= rd && Cases[Next_Hearing] <= rd + 30 ) )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "4 Reporting date",
+            "description": "Next hearings on or after the Reporting Date and within 30 days."
+          },
+          {
+            "name": "Past Response Dates",
+            "expression": [
+              "VAR rd = [Reporting Date Value]",
+              "RETURN CALCULATE ( DISTINCTCOUNT ( Cases[Matter_ID] ), KEEPFILTERS ( Cases[Response_Deadline] < rd ) )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "4 Reporting date"
+          },
+          {
+            "name": "Filed After Reporting Date",
+            "expression": [
+              "VAR rd = [Reporting Date Value]",
+              "RETURN CALCULATE ( DISTINCTCOUNT ( Cases[Matter_ID] ), KEEPFILTERS ( Cases[Filing_Date] > rd ) )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "4 Reporting date"
+          },
+          {
+            "name": "Avg Case Age (days)",
+            "expression": [
+              "VAR rd = [Reporting Date Value]",
+              "RETURN AVERAGEX ( FILTER ( Cases, Cases[Filing_Date] <= rd ), DATEDIFF ( Cases[Filing_Date], rd, DAY ) )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "4 Reporting date"
+          },
+          {
+            "name": "Case Age Label",
+            "expression": [
+              "VAR rd = [Reporting Date Value]",
+              "VAR f = SELECTEDVALUE ( Cases[Filing_Date] )",
+              "RETURN SWITCH ( TRUE (), ISBLANK ( f ), BLANK (), f > rd, \"Filed after Reporting Date — review\", FORMAT ( DATEDIFF ( f, rd, DAY ), \"#,0\" ) & \" days\" )"
+            ],
+            "displayFolder": "4 Reporting date"
+          },
+          {
+            "name": "Cases in Age Band",
+            "expression": [
+              "VAR rd = [Reporting Date Value]",
+              "VAR lo = SELECTEDVALUE ( 'Age Band'[Min Days] )",
+              "VAR hi = SELECTEDVALUE ( 'Age Band'[Max Days] )",
+              "VAR n = IF ( lo < 0,",
+              "    COUNTROWS ( FILTER ( Cases, Cases[Filing_Date] > rd ) ),",
+              "    COUNTROWS ( FILTER ( Cases, Cases[Filing_Date] <= rd && DATEDIFF ( Cases[Filing_Date], rd, DAY ) >= lo && DATEDIFF ( Cases[Filing_Date], rd, DAY ) <= hi ) ) )",
+              "RETURN IF ( n > 0, n )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "4 Reporting date"
+          },
+          {
+            "name": "Days Until Hearing",
+            "expression": [
+              "VAR rd = [Reporting Date Value]",
+              "VAR h = SELECTEDVALUE ( Cases[Next_Hearing] )",
+              "RETURN IF ( NOT ISBLANK ( h ) && h >= rd, DATEDIFF ( rd, h, DAY ) )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "4 Reporting date"
+          },
+          {
+            "name": "Response Flag",
+            "expression": [
+              "VAR rd = [Reporting Date Value]",
+              "VAR r = SELECTEDVALUE ( Cases[Response_Deadline] )",
+              "RETURN SWITCH ( TRUE (), ISBLANK ( r ), BLANK (), r < rd, \"Past response date — review required\", r = rd, \"Due on Reporting Date\", \"Due in \" & DATEDIFF ( rd, r, DAY ) & \" days\" )"
+            ],
+            "displayFolder": "4 Reporting date"
+          },
+          {
+            "name": "Priority Colour",
+            "expression": [
+              "SWITCH ( SELECTEDVALUE ( Cases[Priority] ), \"High\", \"#9F1D5A\", \"Medium\", \"#5B3A99\", \"Low\", \"#0F5E63\" )"
+            ],
+            "displayFolder": "5 Formatting"
+          },
+          {
+            "name": "Response Flag Colour",
+            "expression": [
+              "VAR rd = [Reporting Date Value]",
+              "VAR r = SELECTEDVALUE ( Cases[Response_Deadline] ) RETURN IF ( NOT ISBLANK ( r ) && r < rd, \"#FCA5A5\", \"#5EEAD4\" )"
+            ],
+            "displayFolder": "5 Formatting"
+          },
+          {
+            "name": "Missing Doc Colour",
+            "expression": [
+              "IF ( SELECTEDVALUE ( Cases[Document_Missing] ) = \"None\", \"#5EEAD4\", \"#FBBF24\" )"
+            ],
+            "displayFolder": "5 Formatting"
+          },
+          {
+            "name": "Hearing Urgency Colour",
+            "expression": [
+              "VAR d = [Days Until Hearing] RETURN SWITCH ( TRUE (), ISBLANK ( d ), BLANK (), d <= 7, \"#9F1D5A\", d <= 30, \"#5B3A99\", \"#1E2B5E\" )"
+            ],
+            "displayFolder": "5 Formatting"
+          },
+          {
+            "name": "Client",
+            "expression": [
+              "SELECTEDVALUE ( Cases[Client_Name] )"
+            ],
+            "displayFolder": "5 Formatting"
+          },
+          {
+            "name": "Filter Parts Count",
+            "expression": [
+              "VAR c = IF ( ISFILTERED ( Cases[City] ), 1 ) VAR t = IF ( ISFILTERED ( Cases[Case_Type] ), 1 )",
+              "VAR s = IF ( ISFILTERED ( Cases[Status] ), 1 ) VAR p = IF ( ISFILTERED ( Cases[Priority] ), 1 )",
+              "VAR a = IF ( ISFILTERED ( Cases[Lead_Advocate] ), 1 ) VAR f = IF ( ISFILTERED ( 'Filing Date'[Date] ), 1 )",
+              "RETURN c + t + s + p + a + f + 0"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "Filter Summary",
+            "expression": [
+              "VAR c = IF ( ISFILTERED ( Cases[City] ), \"City: \" & IF ( COUNTROWS ( VALUES ( Cases[City] ) ) > 2, COUNTROWS ( VALUES ( Cases[City] ) ) & \" selected\", CONCATENATEX ( VALUES ( Cases[City] ), Cases[City], \", \" ) ) )",
+              "VAR t = IF ( ISFILTERED ( Cases[Case_Type] ), \"Type: \" & IF ( COUNTROWS ( VALUES ( Cases[Case_Type] ) ) > 2, COUNTROWS ( VALUES ( Cases[Case_Type] ) ) & \" selected\", CONCATENATEX ( VALUES ( Cases[Case_Type] ), Cases[Case_Type], \", \" ) ) )",
+              "VAR s = IF ( ISFILTERED ( Cases[Status] ), \"Status: \" & IF ( COUNTROWS ( VALUES ( Cases[Status] ) ) > 2, COUNTROWS ( VALUES ( Cases[Status] ) ) & \" selected\", CONCATENATEX ( VALUES ( Cases[Status] ), Cases[Status], \", \" ) ) )",
+              "VAR p = IF ( ISFILTERED ( Cases[Priority] ), \"Priority: \" & IF ( COUNTROWS ( VALUES ( Cases[Priority] ) ) > 2, COUNTROWS ( VALUES ( Cases[Priority] ) ) & \" selected\", CONCATENATEX ( VALUES ( Cases[Priority] ), Cases[Priority], \", \" ) ) )",
+              "VAR a = IF ( ISFILTERED ( Cases[Lead_Advocate] ), \"Advocate: \" & IF ( COUNTROWS ( VALUES ( Cases[Lead_Advocate] ) ) > 2, COUNTROWS ( VALUES ( Cases[Lead_Advocate] ) ) & \" selected\", CONCATENATEX ( VALUES ( Cases[Lead_Advocate] ), Cases[Lead_Advocate], \", \" ) ) )",
+              "VAR f = IF ( ISFILTERED ( 'Filing Date'[Date] ), \"Filed \" & FORMAT ( MIN ( 'Filing Date'[Date] ), \"dd MMM yyyy\" ) & \" – \" & FORMAT ( MAX ( 'Filing Date'[Date] ), \"dd MMM yyyy\" ) )",
+              "VAR parts = FILTER ( { c, t, s, p, a, f }, NOT ISBLANK ( [Value] ) )",
+              "RETURN IF ( COUNTROWS ( parts ) = 0, \"All matters\", CONCATENATEX ( parts, [Value], \"  ·  \" ) )"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "Filter Short",
+            "expression": [
+              "VAR n = [Filter Parts Count]",
+              "RETURN SWITCH ( TRUE (), n = 0, \"All matters\", n = 1, [Filter Summary], n & \" filters applied\" )"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "Filing Range Text",
+            "expression": [
+              "IF ( ISFILTERED ( 'Filing Date'[Date] ), \"cases filed \" & FORMAT ( MIN ( 'Filing Date'[Date] ), \"dd MMM yyyy\" ) & \" – \" & FORMAT ( MAX ( 'Filing Date'[Date] ), \"dd MMM yyyy\" ), \"all filing dates\" )"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "Context Line",
+            "expression": [
+              "VAR n = COALESCE ( [Total Cases], 0 )",
+              "VAR tot = CALCULATE ( [Total Cases], REMOVEFILTERS () )",
+              "RETURN IF ( n = 0, \"⚠  No matters match the current filters — press Reset Filters\",",
+              "    \"Showing \" & n & \" of \" & tot & \" matters  ·  \" & [Filter Summary] )"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Outstanding by City",
+            "expression": [
+              "\"Outstanding principal by city · ₹ lakh · \" & [Filter Short]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Claims vs Payments by Type",
+            "expression": [
+              "\"Claims vs payments by case type · ₹ lakh · \" & [Filter Short]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Cases by Status",
+            "expression": [
+              "\"Cases by status · \" & [Filter Short]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Cases by Priority",
+            "expression": [
+              "\"Cases by priority · \" & [Filter Short]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Top 10",
+            "expression": [
+              "\"Top 10 matters by outstanding principal · ₹ lakh · \" & [Filter Short]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Outstanding by State",
+            "expression": [
+              "\"Outstanding principal by state · ₹ lakh · \" & [Filter Short]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Collection by City",
+            "expression": [
+              "\"Collection % by city (payments ÷ claims) · \" & [Filter Short]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Avg Outstanding by Type",
+            "expression": [
+              "\"Average outstanding principal by case type · ₹ lakh · \" & [Filter Short]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Settlement vs Outstanding",
+            "expression": [
+              "\"Proposed settlement vs outstanding principal · ₹ lakh · \" & [Filter Short]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Advocate",
+            "expression": [
+              "\"Claims and payments by lead advocate · ₹ lakh · \" & [Filter Short]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Filing Trend",
+            "expression": [
+              "\"Monthly filing trend · \" & [Filter Short]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Hearing Trend",
+            "expression": [
+              "\"Monthly next-hearing trend · \" & [Filing Range Text]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Response Trend",
+            "expression": [
+              "\"Monthly response-deadline trend · \" & [Filing Range Text]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Case Age",
+            "expression": [
+              "\"Case age at \" & FORMAT ( [Reporting Date Value], \"dd MMM yyyy\" ) & \" · \" & [Filter Short]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Doc Status",
+            "expression": [
+              "\"Cases with vs without missing documents\""
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Missing by Type",
+            "expression": [
+              "\"Missing documents by type\""
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Upcoming",
+            "expression": [
+              "\"Upcoming hearings from \" & FORMAT ( [Reporting Date Value], \"dd MMM yyyy\" ) & \" · \" & COALESCE ( CALCULATE ( DISTINCTCOUNT ( Cases[Matter_ID] ), KEEPFILTERS ( Cases[Next_Hearing] >= [Reporting Date Value] ) ), 0 ) & \" matters\""
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Action Queue",
+            "expression": [
+              "\"Action queue · sorted by response date · \" & [Filter Short]"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "T Register",
+            "expression": [
+              "\"Combined clean register · \" & COALESCE ( [Total Cases], 0 ) & \" matters shown · all 30 fields\""
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "Matter Title",
+            "expression": [
+              "IF ( HASONEVALUE ( Cases[Matter_ID] ), SELECTEDVALUE ( Cases[Matter_ID] ) & \"  ·  \" & SELECTEDVALUE ( Cases[Client_Name] ) & \"  vs  \" & SELECTEDVALUE ( Cases[Respondent] ), \"No single matter selected — right-click any matter on another page → Drill through → Case Details\" )"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "Matter Subtitle",
+            "expression": [
+              "IF ( HASONEVALUE ( Cases[Matter_ID] ), SELECTEDVALUE ( Cases[Case_Type] ) & \"  ·  \" & SELECTEDVALUE ( Cases[Forum] ) & \"  ·  Source: \" & SELECTEDVALUE ( Cases[Source_File] ), \"\" )"
+            ],
+            "displayFolder": "6 Titles"
+          },
+          {
+            "name": "DQ Files Processed",
+            "expression": [
+              "CALCULATE ( DISTINCTCOUNT ( Evidence[Source_File] ), REMOVEFILTERS () )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "7 Data quality"
+          },
+          {
+            "name": "DQ Rows",
+            "expression": [
+              "CALCULATE ( COUNTROWS ( Cases ), REMOVEFILTERS () )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "7 Data quality"
+          },
+          {
+            "name": "DQ Unique Matters",
+            "expression": [
+              "CALCULATE ( DISTINCTCOUNT ( Cases[Matter_ID] ), REMOVEFILTERS () )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "7 Data quality"
+          },
+          {
+            "name": "DQ Duplicate IDs",
+            "expression": [
+              "[DQ Rows] - [DQ Unique Matters]"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "7 Data quality"
+          },
+          {
+            "name": "DQ Missing Fields",
+            "expression": [
+              "CALCULATE ( COUNTBLANK ( Cases[Matter_ID] ) + COUNTBLANK ( Cases[Case_Number] ) + COUNTBLANK ( Cases[Case_Type] ) + COUNTBLANK ( Cases[Forum] ) + COUNTBLANK ( Cases[City] ) + COUNTBLANK ( Cases[State] ) + COUNTBLANK ( Cases[Claimant] ) + COUNTBLANK ( Cases[Respondent] ) + COUNTBLANK ( Cases[Client_Name] ) + COUNTBLANK ( Cases[Client_Role] ) + COUNTBLANK ( Cases[Lead_Advocate] ) + COUNTBLANK ( Cases[Contract_Date] ) + COUNTBLANK ( Cases[Filing_Date] ) + COUNTBLANK ( Cases[Last_Hearing] ) + COUNTBLANK ( Cases[Next_Hearing] ) + COUNTBLANK ( Cases[Response_Deadline] ) + COUNTBLANK ( Cases[Claim_INR] ) + COUNTBLANK ( Cases[Paid_INR] ) + COUNTBLANK ( Cases[Outstanding_INR] ) + COUNTBLANK ( Cases[Legal_Fee_INR] ) + COUNTBLANK ( Cases[Status] ) + COUNTBLANK ( Cases[Priority] ) + COUNTBLANK ( Cases[Invoice_Reference] ) + COUNTBLANK ( Cases[Contract_Reference] ) + COUNTBLANK ( Cases[Client_Email] ) + COUNTBLANK ( Cases[Client_Phone] ) + COUNTBLANK ( Cases[Document_Missing] ) + COUNTBLANK ( Cases[Settlement_Offer_INR] ) + COUNTBLANK ( Cases[Next_Action] ) + COUNTBLANK ( Cases[Source_File] ), REMOVEFILTERS () )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "7 Data quality",
+            "description": "Blank cells across the 30 required fields."
+          },
+          {
+            "name": "DQ Invalid Dates",
+            "expression": [
+              "CALCULATE ( COUNTBLANK ( Cases[Contract_Date] ) + COUNTBLANK ( Cases[Filing_Date] ) + COUNTBLANK ( Cases[Last_Hearing] ) + COUNTBLANK ( Cases[Next_Hearing] ) + COUNTBLANK ( Cases[Response_Deadline] ), REMOVEFILTERS () )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "7 Data quality",
+            "description": "Date cells that could not be converted (blank after type conversion)."
+          },
+          {
+            "name": "DQ Reconciliation Failures",
+            "expression": [
+              "CALCULATE ( COUNTROWS ( FILTER ( Cases, ABS ( Cases[Claim_INR] - Cases[Paid_INR] - Cases[Outstanding_INR] ) > 0.5 || ISBLANK ( Cases[Claim_INR] ) || ISBLANK ( Cases[Paid_INR] ) || ISBLANK ( Cases[Outstanding_INR] ) ) ), REMOVEFILTERS () ) + 0"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "7 Data quality",
+            "description": "Matters where Claim − Paid ≠ Outstanding (or a value is missing)."
+          },
+          {
+            "name": "DQ Evidence Rows",
+            "expression": [
+              "CALCULATE ( COUNTROWS ( Evidence ), REMOVEFILTERS () )"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "7 Data quality"
+          },
+          {
+            "name": "DQ Review Issues",
+            "expression": [
+              "CALCULATE ( COUNTROWS ( Issues ), REMOVEFILTERS () ) + 0"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "7 Data quality"
+          },
+          {
+            "name": "DQ Blocking Issues",
+            "expression": [
+              "CALCULATE ( COUNTROWS ( Issues ), REMOVEFILTERS (), Issues[Severity] <> \"Info\" ) + 0"
+            ],
+            "formatString": "#,0",
+            "displayFolder": "7 Data quality"
+          },
+          {
+            "name": "DQ Summary",
+            "expression": [
+              "\"Fields per matter: \" & FORMAT ( DIVIDE ( [DQ Evidence Rows], [DQ Unique Matters] ), \"0\" ) & \"  ·  Blocking issues: \" & [DQ Blocking Issues] & \"  ·  Informational flags: \" & ( [DQ Review Issues] - [DQ Blocking Issues] )"
+            ],
+            "displayFolder": "7 Data quality"
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "rel_filing",
+        "fromTable": "Cases",
+        "fromColumn": "Filing_Date",
+        "toTable": "Filing Date",
+        "toColumn": "Date"
+      },
+      {
+        "name": "rel_hearing",
+        "fromTable": "Cases",
+        "fromColumn": "Next_Hearing",
+        "toTable": "Hearing Date",
+        "toColumn": "Date"
+      },
+      {
+        "name": "rel_response",
+        "fromTable": "Cases",
+        "fromColumn": "Response_Deadline",
+        "toTable": "Response Date",
+        "toColumn": "Date"
+      },
+      {
+        "name": "rel_evidence",
+        "fromTable": "Evidence",
+        "fromColumn": "Source_File",
+        "toTable": "Cases",
+        "toColumn": "Source_File"
+      },
+      {
+        "name": "rel_issues",
+        "fromTable": "Issues",
+        "fromColumn": "Matter_ID",
+        "toTable": "Cases",
+        "toColumn": "Matter_ID"
+      }
+    ],
+    "expressions": [
+      {
+        "name": "DataFolder",
+        "kind": "m",
+        "expression": "\"C:\\Users\\Pavan Lalwani\\Desktop\\Claude Webinar\\1. Legal_Webinar_100_Case_Files- Power BI\\04_Power_BI_Output\\\" meta [IsParameterQuery = true, Type = \"Text\", IsParameterQueryRequired = true]"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"DataFolder\", \"Cases\", \"Filing Date\", \"Hearing Date\", \"Response Date\", \"Reporting Date\", \"Age Band\", \"Evidence\", \"Issues\", \"_Measures\"]"
+      }
+    ]
+  }
+}

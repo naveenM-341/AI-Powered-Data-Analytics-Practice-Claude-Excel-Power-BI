@@ -1,0 +1,212 @@
+Act as a legal operations analyst, Excel expert and dashboard designer.
+
+Turn my 100 fictional legal case PDFs into ONE completed Excel workbook containing:
+1. Clean combined data that I can show my webinar audience.
+2. A premium interactive dashboard with 24 meaningful visuals.
+3. Source evidence and validation results.
+
+Complete the entire process: read, extract, combine, clean, build, test and deliver. Do not stop at a plan or sample.
+
+SOURCE FILES
+Read all PDFs in 01_Messy_Source_PDFs.
+Do not access the instructor answer-key folder.
+First inspect three files to identify the pattern, then process all 100.
+
+WORKBOOK STRUCTURE
+Create Legal_Case_Intelligence.xlsx with these sheets:
+1. Legal Dashboard
+2. Combined Clean Data
+3. Raw Extracted Data
+4. Extraction Evidence
+5. Review Issues
+6. Data Dictionary
+7. Supporting Calculations
+
+PART 1 — EXTRACT AND COMBINE
+
+Extract one row per case with these 30 columns:
+
+Matter_ID, Case_Number, Case_Type, Forum, City, State,
+Claimant, Respondent, Client_Name, Client_Role,
+Lead_Advocate, Contract_Date, Filing_Date, Last_Hearing,
+Next_Hearing, Response_Deadline, Claim_INR, Paid_INR,
+Outstanding_INR, Legal_Fee_INR, Status, Priority,
+Invoice_Reference, Contract_Reference, Client_Email,
+Client_Phone, Document_Missing, Settlement_Offer_INR,
+Next_Action, Source_File.
+
+In Raw Extracted Data, preserve the extracted values before cleaning.
+
+In Extraction Evidence, record:
+Matter ID, field name, original source text, cleaned value,
+source filename and PDF page number.
+
+PART 2 — CLEAN THE DATA
+
+- Remove leading, trailing and repeated spaces.
+- Standardise names, locations, categories and statuses.
+- Preserve identifiers and standardise them to uppercase.
+- Lowercase email addresses.
+- Keep phone numbers as text.
+- Interpret all source dates as DAY FIRST.
+- Recognise dates with /, - and . separators and month names.
+- Store dates as real Excel dates, displayed as dd mmm yyyy.
+- Convert amounts containing INR, Rs., commas or /- into numeric INR.
+- Use current labelled figures and dates instead of values explicitly described as superseded or replaced.
+- Never count settlement offers as payments.
+- Keep legal fee budgets separate from outstanding principal.
+- Interpret “None” in Document_Missing as no missing document.
+- Never guess missing or conflicting values. Flag them in Review Issues.
+- Do not remove different cases simply because their parties share a name.
+
+Format Combined Clean Data as a named Excel Table with:
+- Clear headers, filters and alternating row colours.
+- Frozen header row and identifying columns.
+- Appropriate column widths and number formats.
+- Conditional formatting for priority and missing evidence.
+- No merged cells inside the data table.
+
+This sheet must be clean and presentation-ready so I can show the audience the complete 100-case register before opening the dashboard.
+
+PART 3 — BUILD THE DASHBOARD
+
+Create a polished, interactive dashboard titled:
+“Legal Case Intelligence”
+Subtitle: “100 Files. One Clear View.”
+
+VISUAL STYLE
+Use a premium Gen Z design:
+- Dark navy background.
+- Purple, cyan and teal accents.
+- High-contrast white text.
+- Large KPI cards and rounded panels.
+- Consistent typography and generous spacing.
+- Subtle icons where supported.
+- Clean charts with minimal clutter.
+- Hide gridlines and unnecessary worksheet headings.
+- Make it visually engaging and readable during screen sharing.
+- Use clear section labels: Money Overview, Case Landscape,
+  Dates and Deadlines, and Action Centre.
+
+Arrange the dashboard in a coherent layout. Place the overview at the top, analysis below and action tables at the bottom. Avoid squeezing all visuals into one screen.
+
+CREATE THESE 24 VISUALS
+
+KPI CARDS
+1. Total cases.
+2. Total claim amount.
+3. Total payments received.
+4. Total outstanding principal.
+5. Collection percentage.
+6. Total legal fee budget.
+
+ANALYTICAL CHARTS
+7. Outstanding principal by city.
+8. Claims versus payments by case type.
+9. Cases by status.
+10. Cases by priority.
+11. Cases by state.
+12. Cases by lead advocate.
+13. Monthly case filings.
+14. Monthly next hearings.
+15. Monthly response deadlines.
+16. Cases with versus without missing documents.
+17. Missing documents by document type.
+18. Top 10 cases by outstanding principal.
+19. Settlement offers versus outstanding principal by case type.
+20. Collection percentage by city.
+21. Average outstanding principal by case type.
+22. Case age since filing, grouped into sensible age bands.
+
+ACTION TABLES
+23. Upcoming hearings:
+    Matter ID, client, next hearing, lead advocate and priority.
+24. Action queue:
+    Matter ID, status, missing document, response deadline
+    and next action.
+
+Use the most suitable chart for each question. Avoid 3D charts and decorative visuals that do not communicate useful information.
+
+PART 4 — MAKE IT INTERACTIVE AND FUN
+
+Add native Excel slicers for:
+- City.
+- Case type.
+- Status.
+- Priority.
+- Lead advocate.
+
+Add a filing-date timeline where supported.
+
+Connect slicers to every applicable chart, KPI and action table.
+Use shared PivotTable caches or the Data Model where appropriate.
+Do not create slicers that only filter one chart while leaving related totals unchanged.
+
+Include:
+- A clearly labelled Reporting Date input.
+- A visible explanation of how to clear slicer filters.
+- Clickable navigation between Dashboard and Combined Clean Data.
+- Useful chart labels and readable legends.
+- Conditional formatting and data bars in action tables.
+- Clear empty-state messages when filters return no results.
+
+Default Reporting Date to the latest Last_Hearing date in the dataset. Label this as a demonstration assumption.
+
+Use Reporting Date for:
+- Case age calculations.
+- Upcoming hearings within the next 30 days.
+- Highlighting response deadlines earlier than that date.
+
+Label past response dates as “Past response date — review required”.
+Do not assume a task is incomplete merely because its date has passed.
+
+ANIMATIONS
+Check what the Excel environment actually supports.
+Keep the main deliverable macro-free in .xlsx format.
+Use subtle visual interactions where available, but do not claim standard Excel charts support web-style animations.
+
+If genuine animations are unavailable, complete the interactive Excel dashboard and state this limitation briefly. Do not replace the Excel deliverable with HTML.
+
+PART 5 — CALCULATIONS AND INSIGHTS
+
+- Calculate collection percentage as SUM(Paid_INR) divided by SUM(Claim_INR).
+- Do not average individual case collection percentages.
+- Calculate case age from Filing_Date to Reporting Date.
+- Flag future filing dates rather than producing misleading negative age bands.
+- Display dashboard money in ₹ lakh with clear labels.
+- Preserve full numeric INR values in Combined Clean Data.
+- Handle zero denominators and empty filtered results.
+- Clearly distinguish proposed settlements from realised collections.
+
+Add three concise, data-backed observations near the dashboard overview. Derive them from the actual data. If they do not update with slicers, label them “Full dataset insights”.
+
+PART 6 — TEST EVERYTHING
+
+Before delivering:
+1. Confirm every source PDF was processed.
+2. Confirm 100 unique matters, one row per matter and all 30 required columns.
+3. Check missing fields, duplicate IDs and invalid dates.
+4. Verify Claim_INR minus Paid_INR equals Outstanding_INR.
+5. Reconcile dashboard totals with Combined Clean Data.
+6. Confirm all 24 visuals exist.
+7. Test each slicer and every applicable connection.
+8. Test Reporting Date calculations and empty results.
+9. Check for formula errors, clipped labels and overlapping objects.
+10. Reopen the saved workbook and verify the data, charts and formatting.
+
+Record checks and unresolved problems in Review Issues.
+Clearly distinguish checks you performed from features you could not test.
+
+DELIVER
+- Legal_Case_Intelligence.xlsx
+- Combined_Clean_Data.csv
+
+Open the workbook on Legal Dashboard by default.
+Keep Combined Clean Data as the second sheet for my live audience demonstration.
+
+Use the available tools to create the actual files. If a required feature is unsupported, complete the remaining work and clearly explain the limitation. Never present a decorative mock-up as a functioning dashboard.
+
+Give me download links and a short explanation of:
+- What was extracted and cleaned.
+- How to use the filters.
+- Any unresolved review issues or unsupported features.
