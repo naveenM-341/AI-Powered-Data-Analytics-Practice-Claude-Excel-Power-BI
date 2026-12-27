@@ -39,8 +39,6 @@ dashboard/     HTML dashboard
 screenshots/   dashboard images
 ```
 
-## Status
-In progress.
 
 ## Key Findings
 To be added after analysis.
